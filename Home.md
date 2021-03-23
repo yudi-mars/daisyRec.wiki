@@ -1,5 +1,9 @@
 # Welcome to the daisyRec wiki!
 
+export FLASK_APP=app_tuner.py
+
+flask run
+
 
 ## Examples to run:
 
