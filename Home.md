@@ -1,8 +1,25 @@
 # Welcome to the daisyRec wiki!
 
-export FLASK_APP=app_tuner.py
+Here is the tutorial example to instruct you how to use daisyRec.
 
-flask run
+Make sure that you have already switch to the **dev** branch
+
+## Start the GUI
+
+We just build a simple GUI to automatically generate commands that you might need to tune or run certain algorithms.
+
+Before watching this tutorial, ensure that all requirements 
+
+Firstly, you need to open the console and implement these code successively:
+```
+>>>cd daisyRec
+>>>export FLASK_APP=app_tuner.py
+>>>flask run
+```
+
+the console will then let you to visit the GUI via such URL(http://127.0.0.1:5000/)
+
+
 
 
 ## Examples to run:
