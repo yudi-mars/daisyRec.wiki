@@ -8,7 +8,7 @@ Make sure that you have already switch to the **dev** branch
 
 We just build a simple GUI to automatically generate commands that you might need to tune or run certain algorithms.
 
-Before watching this tutorial, ensure that all requirements 
+Before watching this tutorial, ensure that all requirements  have been installed in your enviroment.
 
 Firstly, you need to open the console and implement these code successively:
 ```
