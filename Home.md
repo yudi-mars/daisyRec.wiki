@@ -43,7 +43,7 @@ python main.py --epochs=50 --problem_type=point --algo_name=vae --dataset=ml-100
 ```
 
 ```
-python hpo_tuner.py --score_metric=ndcg --tune_epochs=30 --problem_type=point --algo_name=vae --dataset=ml-100k --prepro=origin --topk=50 --test_method=tloo --val_method=tloo --test_size=0.2 --val_size=0.1 --fold_num=5 --cand_num=1000 --sample_method=uniform --sample_ratio=0 --gpu=0 --loss_type=CL --tune_pack='''{"batch_size":[128,512,[128],"choice"],"dropout":[0.1,0.9,0.1,"float"],"lr":[0.01,0.1,0,"float"],"reg_1":[0.01,0.1,0,"float"],"reg_2":[0.01,0.1,0,"float"],"kl_reg":[0.01,0.1,0,"float"]}'''
+python hpo_tuner.py --score_metric=ndcg --tune_epochs=30 --problem_type=point --algo_name=vae --dataset=ml-100k --prepro=origin --topk=50 --test_method=tloo --val_method=tloo --test_size=0.2 --val_size=0.1 --fold_num=5 --cand_num=1000 --sample_method=uniform --sample_ratio=0 --gpu=0 --loss_type=CL --tune_pack={"batch_size":[128,512,[128],"choice"],"dropout":[0.1,0.9,0.1,"float"],"lr":[0.01,0.1,0,"float"],"reg_1":[0.01,0.1,0,"float"],"reg_2":[0.01,0.1,0,"float"],"kl_reg":[0.01,0.1,0,"float"]}
 ```
 
 Before running these commands, make sure that the dataset has already downloaded into specific position in `daisyRec`, e.g. `data/ml-100k`
